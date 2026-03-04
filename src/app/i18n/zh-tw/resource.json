@@ -1,0 +1,19 @@
+{
+    "3D": "3D",
+    "Cancel": "取消",
+    "Date modified": "修改日期",
+    "File": "檔案",
+    "File folder": "檔案資料夾",
+    "Front": "前視",
+    "Left": "左視",
+    "Load G-code": "載入 G-code",
+    "Name": "名稱",
+    "Passwords should be equal.": "密碼必須相同。",
+    "Right": "右視",
+    "Size": "大小",
+    "This field is required.": "此欄位為必填。",
+    "Top": "上視",
+    "Type": "類型",
+    "Watch Directory": "監看資料夾",
+    "{{extname}} File": "{{extname}} 檔案"
+}
